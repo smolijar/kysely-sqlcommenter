@@ -1,9 +1,9 @@
 {
   "name": "kysely-sqlcommenter",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "SqlCommenter plugin and helpers for Kysely",
   "type": "module",
-  "packageManager": "pnpm@11.13.1",
+  "packageManager": "pnpm@11.29.0",
   "author": "Jaroslav Šmolík <smolijar@gmail.com>",
   "license": "MIT",
   "repository": {
@@ -47,9 +47,9 @@
   },
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "kysely": "^0.29.2",
-    "typescript": "^5.9.3",
-    "vite": "^8.1.6",
+    "kysely": "^0.29.9",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
     "vitest": "^4.1.12"
   }
 }
